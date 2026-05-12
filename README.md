@@ -1,0 +1,1 @@
+# Responsi-Partner-24.12.3164
